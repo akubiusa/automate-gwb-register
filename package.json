@@ -18,14 +18,14 @@
     "fix:prettier": "prettier --write src",
     "lint:eslint": "eslint . -c eslint.config.mjs",
     "dev": "tsx watch ./src/main.ts",
-    "fix": "run-z fix:prettier fix:eslint",
+    "fix": "run-s fix:prettier fix:eslint",
     "preinstall": "npx only-allow pnpm",
     "lint:tsc": "tsc",
     "test": "vitest run",
     "start": "tsx ./src/main.ts",
     "lint:prettier": "prettier --check src",
     "fix:eslint": "eslint . -c eslint.config.mjs --fix",
-    "lint": "run-z lint:prettier,lint:eslint,lint:tsc"
+    "lint": "run-p lint:prettier lint:eslint lint:tsc"
   },
   "devDependencies": {
     "@book000/eslint-config": "1.17.18",
@@ -33,8 +33,8 @@
     "@octokit/rest": "22.0.1",
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
+    "npm-run-all2": "9.1.0",
     "prettier": "3.10.1",
-    "run-z": "2.1.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
     "vitest": "5.1.2"

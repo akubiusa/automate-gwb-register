@@ -1,6 +1,6 @@
 {
   "ignores": [
     "@types/node",
-    "run-z"
+    "npm-run-all2"
   ]
 }
